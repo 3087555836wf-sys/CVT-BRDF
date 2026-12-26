@@ -4,6 +4,12 @@
 
 吴祖扬 (Tsu-Yang Wu), 王放 (Fang Wang), 王宏 (Hong Wang), 萨鲁·库马里 (Saru Kumari), 张福泉 (Fuquan Zhang)
 
+## Code availability and scope
+
+This repository contains the CVT-BRDF implementation for the seven-dimensional configuration reported in the paper, code for receiver-side simulations with Gaussian and sparse impulsive interference, evaluation utilities, and archived numerical records. It supports inspection of the method, synthetic smoke testing, and replay of the reported table calculations. It is not a turnkey reproduction package: pretrained checkpoints and measured BRDF inputs are not distributed, and full model evaluation requires those external materials. The interference results come from controlled simulations; the paper does not claim testing over a physical noisy communication link.
+
+The repository is publicly viewable. **No license to reuse, modify, or redistribute this code is currently granted.** Dataset, dependency, and third-party asset terms remain separate. See [LICENSE](LICENSE), [NOTICE.md](NOTICE.md), and [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
+
 ## Abstract
 
 Capturing view- and light-dependent appearance on resource-constrained consumer devices using measured bidirectional reflectance distribution functions (BRDFs) is limited by high transmission and storage costs and sensitivity to code corruption. In particular, an error in a single component of a compact representation may distort the appearance across multiple regions of an object. To jointly address payload compactness, receiver storage limits, and error resilience, we propose CVT-BRDF (Convolutional Volumetric Transformer for BRDF), a low-cost, robust compression and transfer method. CVT-BRDF encodes each measured BRDF into a low-dimensional material code and trains a shared decoder to recover the reflectance table from slightly perturbed codes. Experiments show a table-to-code ratio of about 624,857:1 (28 bytes per material), a 2.641 MB receiver footprint (92.5% below the five-baseline average), and 53.2% lower mean error across eight Gaussian and impulsive interference settings.
