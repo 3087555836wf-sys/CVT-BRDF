@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68","wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cvt-brdf"
+version = "0.1.0.dev0"
+description = "Compact material updates for measured BRDFs"
+readme = "README.md"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["cvt_brdf*"]
+
+[tool.setuptools.package-data]
+cvt_brdf = ["configs/*.csv","configs/*.json","configs/*.xml"]

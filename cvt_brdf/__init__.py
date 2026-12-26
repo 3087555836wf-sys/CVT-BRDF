@@ -1,0 +1,1 @@
+"""CVT-BRDF research implementation."""

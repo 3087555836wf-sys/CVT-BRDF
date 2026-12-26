@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scene version="0.6.0">
+	<integrator type="path">
+		<integer name="bsdfSamples" value="4" />
+		<integer name="emitterSamples" value="4" />
+		<integer name="shadingSamples" value="4" />
+		<boolean name="hideEmitters" value="true" />
+	</integrator>
+
+	
+	<bsdf type="cooktorrance" id="alum-bronze-cook-torrance">
+		<rgb name="diffuseReflectance" value="0.0886, 0.0602, 0.0299" />
+		<rgb name="specularReflectance" value="0.118, 0.0698, 0.0371" />
+		<float name="F0" value="0.203" />
+		<float name="roughness" value="0.05" />
+	</bsdf>
+	<shape type="obj">
+		<string name="filename" value="USER_SUPPLIED" />
+		<bsdf type="merl" id="alum-bronze">
+        	<string name="binary" value="USER_SUPPLIED" />
+			    <ref id="alum-bronze-cook-torrance" />
+		</bsdf>
+		<transform name="toWorld">
+			<rotate y="1" angle="180.00" />
+		</transform>
+	</shape>
+	<sensor type="perspective">
+		<float name="focusDistance" value="10.9359" />
+		<float name="fov" value="15.8415" />
+		<string name="fovAxis" value="x" />
+		<transform name="toWorld">
+
+			<lookat target="0.00150704, 0.531232, -3.93591" origin="0.00150704, 0.531232, -4.93591" up="0, 1, 0" />
+		</transform>
+
+		<sampler type="ldsampler">
+			<integer name="sampleCount" value="1024" />
+		</sampler>
+
+		<film type="hdrfilm">
+			<boolean name="banner" value="false" />
+			<float name="exposure" value="1" />
+			
+			<float name="gamma" value="-1" />
+			<integer name="height" value="224" />
+			<string name="pixelFormat" value="rgb" />
+			<string name="tonemapMethod" value="gamma" />
+			<integer name="width" value="224" />
+
+			<rfilter type="gaussian" />
+		<string name="componentFormat" value="float32" /></film>
+		<boolean name="sample_env" value="false" />
+	</sensor>
+	<emitter type="envmap" id="Area_002-light">
+		<string name="filename" value="USER_SUPPLIED" />
+		<float name="scale" value="1" />
+	</emitter>
+	
+</scene>
