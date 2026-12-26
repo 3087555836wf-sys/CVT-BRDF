@@ -4,6 +4,14 @@
 
 Tsu-Yang Wu, Fang Wang, Hong Wang, Saru Kumari, Fuquan Zhang
 
+&#21556;&#31062;&#25196;&#12289;&#29579;&#25918;&#12289;&#29579;&#23439;&#12289;&#33832;&#40065;&#183;&#24211;&#39532;&#37324;&#12289;&#24352;&#31119;&#27849;
+
+## Abstract
+
+Capturing view- and light-dependent appearance on resource-constrained consumer devices using measured bidirectional reflectance distribution functions (BRDFs) is limited by high transmission and storage costs and sensitivity to code corruption. In particular, an error in a single component of a compact representation may distort the appearance across multiple regions of an object. To jointly address payload compactness, receiver storage limits, and error resilience, we propose CVT-BRDF (Convolutional Volumetric Transformer for BRDF), a low-cost, robust compression and transfer method. CVT-BRDF encodes each measured BRDF into a low-dimensional material code and trains a shared decoder to recover the reflectance table from slightly perturbed codes. Experiments show a table-to-code ratio of about 624,857:1 (28 bytes per material), a 2.641 MB receiver footprint (92.5% below the five-baseline average), and 53.2% lower mean error across eight Gaussian and impulsive interference settings.
+
+## Implementation and evaluation
+
 This repository packages the seven-dimensional CVT-BRDF experiment for portable execution. It includes the model, training and evaluation code, receiver-side simulations, and archived results for Tables 1 and 2. See [NOTICE.md](NOTICE.md) for asset and distribution restrictions. [Validation options](REPRODUCIBILITY.md) describe what requires private assets.
 
 The encoder represents each measured isotropic BRDF with seven float32 values (**28 bytes** before framing). A shared decoder reconstructs the reflectance table at the receiver. The paper tests reconstruction of the same 151 materials used during training, not generalization to unseen materials or transmission over a physical noisy link.
