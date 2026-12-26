@@ -2,9 +2,7 @@
 
 **CVT-BRDF: Low-Cost, Robust Compression and Transfer of Measured BRDFs for Consumer Electronics**
 
-Tsu-Yang Wu, Fang Wang, Hong Wang, Saru Kumari, Fuquan Zhang
-
-&#21556;&#31062;&#25196;&#12289;&#29579;&#25918;&#12289;&#29579;&#23439;&#12289;&#33832;&#40065;&#183;&#24211;&#39532;&#37324;&#12289;&#24352;&#31119;&#27849;
+<span translate="no">Tsu-Yang Wu, Fang Wang, Hong Wang, Saru Kumari, Fuquan Zhang</span>
 
 ## Abstract
 
