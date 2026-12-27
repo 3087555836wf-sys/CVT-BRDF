@@ -2,7 +2,7 @@
 
 The paper authors report training the CVT checkpoints used for evaluation. The full model definition is adapted from the team's experimental source, including the convolution and attention blocks. This does not identify the owner of every inherited implementation. No ownership of contributions from other researchers is asserted. Training, deterministic evaluation, channel, rendering and aggregation entry points were reorganized for portability. Do not assume the new Python file sizes are those of the archived receiver.
 
-Public access does not grant a general redistribution license. See LICENSE. Model checkpoints require separate authorization. No third-party baseline implementation, measured table, mesh, lighting image, renderer executable, plugin or paper is included. The serialized file lengths and numerical extracts are not a transfer of rights in the upstream assets.
+The [LICENSE](LICENSE) permits anyone to download, keep local copies, run the code, and make local changes needed to reproduce the paper’s results for noncommercial research or education, without case-by-case approval. It does not permit redistribution or commercial use. Model checkpoints require separate authorization. No third-party baseline implementation, measured table, mesh, lighting image, renderer executable, plugin or paper is included. The serialized file lengths and numerical extracts are not a transfer of rights in the upstream assets.
 
 ## External resources
 
