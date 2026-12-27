@@ -1,11 +1,11 @@
 CVT-BRDF RESEARCH REPRODUCTION PERMISSION
 Version 1.0 — 2026
 
-The CVT-BRDF project authors grant every recipient permission, without requesting individual approval, to download this repository, make and keep local copies, run the code, and make local changes reasonably needed to inspect or reproduce the results reported in the CVT-BRDF paper. This permission is worldwide, nonexclusive, royalty-free, and limited to noncommercial research and educational use.
+The CVT-BRDF project authors grant every recipient permission, without requesting individual approval, to download this repository, make and keep local copies, and run the unmodified code solely to inspect or reproduce results reported in the CVT-BRDF paper. This permission is worldwide, nonexclusive, royalty-free, and limited to noncommercial research and educational use.
 
 When reporting results obtained with this code, cite the CVT-BRDF paper and identify the repository revision used.
 
-This permission does not authorize distributing or publishing copies of the repository or its source code, sublicensing it, or using it for commercial purposes. Uses outside the scope above require separate written permission from the relevant rights holders.
+This permission does not authorize modifying the source code, distributing or publishing copies of the repository or its source code, sublicensing it, or using it for commercial purposes. Uses outside the scope above require separate written permission from the relevant rights holders.
 
 This permission applies only to original CVT-BRDF project code for which the project authors hold the necessary rights. It does not cover datasets, pretrained checkpoints, third-party code, dependencies, renderer software, scene assets, or other external materials; their respective terms apply.
 
